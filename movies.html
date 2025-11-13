@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies - MovieMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="blog.html">Blog</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Signup</a>
+        </nav>
+    </header>
+
+    <section class="movies-grid">
+        <div class="movie-card">
+            <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6" alt="Movie 1">
+            <h3>Movie 1</h3>
+            <p>⭐ 8.5/10</p>
+            <button onclick="addFavorite('Movie 1')">Add to Favorites</button>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://images.unsplash.com/photo-1581905764498-c42c74c5e5e0" alt="Movie 2">
+            <h3>Movie 2</h3>
+            <p>⭐ 7.9/10</p>
+            <button onclick="addFavorite('Movie 2')">Add to Favorites</button>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://images.unsplash.com/photo-1601742062071-1d6232f2299e" alt="Movie 3">
+            <h3>Movie 3</h3>
+            <p>⭐ 9.1/10</p>
+            <button onclick="addFavorite('Movie 3')">Add to Favorites</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
